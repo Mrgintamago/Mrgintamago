@@ -49,7 +49,7 @@ AI Intern, AI Solutions Department.
 AI Safety Engineer, AI Infrastructure & Data track. Twelve weeks full time: data and feature pipelines, containerised serving, monitoring and tracing, guardrails and human in the loop.
 
 **PTIT** <sub>2022 to now</sub><br/>
-Information Security, senior year, GPA 3.5 / 4.0.
+Information Security, senior year. Last semester GPA 3.5 / 4.0.
 
 </td>
 </tr>
