@@ -1,132 +1,131 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Nguyễn Xuân Quang · AI Security"/>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0845,50:6a3093,100:b57edc&height=200&section=header&text=Mrgintamago&fontColor=f3e8ff&fontSize=56&fontAlignY=35&desc=⚡%20AI%20Security%20·%20Detection%20Engineering%20⚡&descAlignY=58&descSize=18" />
+<p align="center">
+  <img src="https://img.shields.io/badge/VinSOC-AI_Intern-3a1466?style=flat-square&labelColor=1e0b36"/>
+  <img src="https://img.shields.io/badge/VinUni_×_Vingroup-AI_Talent_Program_Cohort_3-6a3093?style=flat-square&labelColor=1e0b36"/>
+  <img src="https://img.shields.io/badge/PTIT-Information_Security-9b5de5?style=flat-square&labelColor=1e0b36"/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Mrgintamago.Mrgintamago&left_color=%231e0b36&right_color=%23b57edc"/>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B57EDC&center=true&vCenter=true&width=520&lines=AI+Intern+%40+VinSOC;AI+Safety+Engineer+%E2%80%94+VinUni+Talent+Program;Agentic+SOC+%2B+Guardrails;Detection+Engineering+%7C+Malware+Analysis;Electro+Charged+%E2%9A%A1+Keqing+Main)](https://git.io/typing-svg)
+<br/>
 
-![Keqing GIF](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWs3YzByamR6ZWpma2t1eTVtZW9nZmhkNTBoY2lnbjVmdHk0Nno2cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HZzyYYSDpcfHTrQIC9/giphy.gif)
+<table>
+<tr>
+<td width="55%" valign="top">
 
-</div>
+### About
 
-> *"Đừng chờ thần linh ban phát — tự tay mình làm."* — tinh thần Ngọc Hành Tinh, áp vào security: không tin mặc định, tự kiểm chứng mọi thứ.
+I work on the security side of AI: how an LLM agent should read alerts, call tools and touch state without becoming the weakest link in a SOC.
 
----
+Right now I am an AI Intern in the AI Solutions Department at **VinSOC**. I am also an alumnus of Cohort 3 of the **Vingroup 20,000 Applied AI Talent Program** at VinUniversity as an AI Safety Engineer on the AI Infrastructure & Data track. I study Information Security at PTIT, Ho Chi Minh City.
 
-## ⚡ About Me
+Most of my lab time goes to Wazuh rules, YARA, FLARE-VM and red teaming my own detections to see what survives.
 
-```python
-class Mrgintamago:
-    name       = "Nguyễn Xuân Quang"
-    location   = "Ho Chi Minh City, Vietnam 🇻🇳"
-    education  = "Information Security @ PTIT (2022 – now)"
-    work       = "AI Intern — AI Solutions Department @ VinSOC"
-    program    = "VinGroup 20,000 Applied AI Talent Program — Cohort 3 @ VinUniversity"
-    track      = "AI Safety Engineer · AI Infrastructure & Data"
-    focus      = ["AI Security", "Agentic SOC", "Detection Engineering", "Malware Analysis"]
-    languages  = {"English": "B2", "Japanese": "~N4"}
-    main       = "Keqing ⚡ — Yuheng of the Liyue Qixing"
-```
+</td>
+<td width="45%" align="center" valign="middle">
+  <img src="https://media2.giphy.com/media/32o1C0pz7HHC32ShtI/giphy.gif" width="100%" alt="Keqing in Liyue Harbor"/>
+  <sub>Keqing, Liyue Harbor · miHoYo / HOYO-MiX</sub>
+</td>
+</tr>
+</table>
 
----
+<br/>
 
-## 🟣 Experience
+## Experience
 
-**⚡ VinSOC** — *AI Intern, AI Solutions Department* · 2026
+<table>
+<tr>
+<td width="30%" valign="top"><b>VinSOC</b><br/><sub>2026</sub></td>
+<td valign="top">AI Intern, AI Solutions Department.</td>
+</tr>
+<tr>
+<td valign="top"><b>Vingroup 20,000 Applied AI Talent Program</b><br/><sub>VinUniversity · Cohort 3 · 2026</sub></td>
+<td valign="top">
+AI Safety Engineer, AI Infrastructure & Data track. Twelve weeks full time on the 3 + 3 + 6 model: three weeks of foundations, three of applied simulation and six on a real project with an industry partner. Daily labs covered RAG, multi-agent systems, guardrails and HITL, data pipelines, lakehouse, feature stores, model serving and data governance.
+<br/><br/>
+On team project <b>P-203</b> I built the data and control pipeline: evidence hashing on ingest (G1), typed parsing with per field trust levels (G2), the sanitisation gate that every alert, tool result and model response passes before it reaches the agent (G4), and the workflow layer that is the single writer of state (G5).
+</td>
+</tr>
+<tr>
+<td valign="top"><b>PTIT</b><br/><sub>2022 to present</sub></td>
+<td valign="top">Information Security, senior year. GPA 3.5 / 4.0 this year.</td>
+</tr>
+</table>
 
-**⚡ VinGroup 20,000 Applied AI Talent Program** — *AI Safety Engineer, AI Infrastructure & Data track* · Cohort 3 with VinUniversity · 2026
-- Chương trình **“Nhân tài AI thực chiến”** của Vingroup × VinUni: 12 tuần full-time theo mô hình **3 + 3 + 6** (3 tuần nền tảng → 3 tuần mô phỏng ứng dụng → 6 tuần làm dự án thực tế với doanh nghiệp).
-- Track AI Infrastructure & Data: data/feature pipelines, containerised serving, monitoring & tracing, data governance & security, guardrails & human-in-the-loop.
-- Dự án nhóm **P-203** — xây data & control pipeline: evidence hashing khi ingest (G1), typed parsing với trust level theo từng field (G2), sanitisation gate cho mọi alert / tool result / model response trước khi tới agent (G4), workflow layer là single writer của state (G5).
+<br/>
 
----
+## Selected work
 
-## 🗡️ Featured Projects
+Several of these are private or belong to partners, P-203 included, so they will not show up in my repositories.
 
-| Project | Stack | Highlight |
-|---|---|---|
-| **Agentic SOC with Guardrails** (P-203) 🔒 | LangGraph, Agentic AI, HITL | Tự động điều tra alert, mọi action bị chặn bởi control, checkpoint validate và human oversight · [c4-app-203.io.vn](https://c4-app-203.io.vn) |
-| **Wazuh SIEM Lab + ML IDS** 🔒 | Kali, NetExec, Impacket, Wazuh, Sysmon, YARA | Full intrusion chain (SMB brute force → LOLBin → log clearing → WMI persistence), dựng lại timeline + map MITRE ATT&CK — detection sống sót sau khi attacker xoá log |
-| [**Multi-layer NIDS**](https://github.com/Mrgintamago/Multiplayer-IDS) | Python, LightGBM, Scapy, Zeek, Wazuh | Detector song song packet / flow / session — F1 **0.998 / 0.985 / 0.973**, 4.8 ms latency, < 98 MB RAM khi red-team live |
-| **DPDK Network Data Pipeline** 🔒 | DPDK, PCAP, flow extraction | PCAP → flow records cho training offline, DPDK capture cho live test |
-| [**RAG_PENTEST**](https://github.com/Mrgintamago/RAG_PENTEST) | Streamlit, OIDC, Chroma, Gemini | Internal RAG được hardening theo checklist bảo mật |
-| **IoT Malware Classification** 🔒 | RF, XGBoost, LightGBM, LSTM, SHAP | Phân loại họ mã độc IoT (Mirai, Gafgyt…) theo hành vi, đánh giá cross-architecture |
+| Project | What it does | Stack |
+|:--|:--|:--|
+| **Agentic SOC with Guardrails** · P-203 · [site](https://c4-app-203.io.vn) | Automates alert investigation while every agent action stays behind explicit controls, validation checkpoints and a human reviewer. | LangGraph, Python |
+| **Wazuh SIEM Lab with ML detection** | Ran a full intrusion chain on an isolated segment (SMB brute force, privileged session, LOLBin payload, log clearing, WMI persistence), then rebuilt the timeline from Wazuh alerts and mapped it to ATT&CK. Detection survived the log wipe. | Wazuh, Sysmon, YARA, Impacket, NetExec |
+| [**Multi-layer NIDS**](https://github.com/Mrgintamago/Multiplayer-IDS) | Packet, flow and session detectors in parallel. F1 0.998 / 0.985 / 0.973; in a live red team test it raised 35 clean alerts at 4.8 ms mean latency under 98 MB RAM. | LightGBM, scikit-learn, Scapy, Zeek |
+| **DPDK network data pipeline** | Turns PCAP traces into flow records for training and captures live traffic with DPDK during testing. | DPDK, PCAP |
+| [**RAG_PENTEST**](https://github.com/Mrgintamago/RAG_PENTEST) | Internal document QA hardened against its own security checklist: OIDC login through Auth0, with each security requirement tracked against automated tests. | Streamlit, Auth0, Chroma, Gemini |
+| **IoT malware classification** | Classifies Mirai, Gafgyt, DarkNexus and Tsunami from runtime behaviour, explains with SHAP and tests on an unseen CPU architecture. | XGBoost, LightGBM, LSTM, SHAP |
 
-> 🔒 = private / chưa public — nhiều đồ án (như P-203) không đưa lên GitHub, nên profile không phản ánh hết.
+<br/>
 
----
+## Toolkit
 
-## 🛡️ Arsenal
+<p>
+<b>AI security</b><br/>
+<img src="https://img.shields.io/badge/LangGraph-1e0b36?style=for-the-badge&logo=langchain&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/Guardrails-1e0b36?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Injection_Defense-1e0b36?style=for-the-badge"/>
+</p>
+<p>
+<b>Detection and response</b><br/>
+<img src="https://img.shields.io/badge/Wazuh-1e0b36?style=for-the-badge&logo=wazuh&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/Elastic-1e0b36?style=for-the-badge&logo=elastic&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/Sysmon-1e0b36?style=for-the-badge&logo=windows&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/YARA-1e0b36?style=for-the-badge&logo=virustotal&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-1e0b36?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Zeek-1e0b36?style=for-the-badge&logo=wireshark&logoColor=c4a1f0"/>
+</p>
+<p>
+<b>Offense and malware analysis</b><br/>
+<img src="https://img.shields.io/badge/Kali-1e0b36?style=for-the-badge&logo=kalilinux&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/Metasploit-1e0b36?style=for-the-badge&logo=metasploit&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/Impacket-1e0b36?style=for-the-badge&logo=python&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/FLARE--VM-1e0b36?style=for-the-badge"/>
+</p>
+<p>
+<b>Code and infrastructure</b><br/>
+<img src="https://img.shields.io/badge/Python-1e0b36?style=for-the-badge&logo=python&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/C%23-1e0b36?style=for-the-badge&logo=dotnet&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/Java-1e0b36?style=for-the-badge&logo=openjdk&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/SQL-1e0b36?style=for-the-badge&logo=postgresql&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/Docker-1e0b36?style=for-the-badge&logo=docker&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/Linux-1e0b36?style=for-the-badge&logo=linux&logoColor=c4a1f0"/>
+<img src="https://img.shields.io/badge/AWS-1e0b36?style=for-the-badge&logo=amazonwebservices&logoColor=c4a1f0"/>
+</p>
 
-<div align="center">
+<br/>
 
-**AI Security**<br/>
-![LangGraph](https://img.shields.io/badge/LangGraph-6a3093?style=for-the-badge&logo=langchain&logoColor=white)
-![Guardrails](https://img.shields.io/badge/Guardrails_%26_Least_Privilege-8e44ad?style=for-the-badge&logoColor=white)
-![HITL](https://img.shields.io/badge/Human--in--the--Loop-9b59b6?style=for-the-badge&logoColor=white)
+## Off duty
 
-**Detection & Response**<br/>
-![Wazuh](https://img.shields.io/badge/Wazuh-3b1f5c?style=for-the-badge&logo=wazuh&logoColor=white)
-![Elastic](https://img.shields.io/badge/Elastic_Security-3b1f5c?style=for-the-badge&logo=elastic&logoColor=white)
-![Sysmon](https://img.shields.io/badge/Sysmon-3b1f5c?style=for-the-badge&logo=windows&logoColor=white)
-![YARA](https://img.shields.io/badge/YARA-3b1f5c?style=for-the-badge&logoColor=white)
-![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-3b1f5c?style=for-the-badge&logoColor=white)
+Keqing main. She is the Yuheng of the Liyue Qixing and refuses to wait for a god to sort things out, which is also how I feel about unverified alerts.
 
-**Offensive & Malware Analysis**<br/>
-![Kali](https://img.shields.io/badge/Kali_Linux-6a3093?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-6a3093?style=for-the-badge&logo=metasploit&logoColor=white)
-![Impacket](https://img.shields.io/badge/Impacket-6a3093?style=for-the-badge&logoColor=white)
-![FLARE-VM](https://img.shields.io/badge/FLARE--VM-6a3093?style=for-the-badge&logoColor=white)
-![PEStudio](https://img.shields.io/badge/PEStudio-6a3093?style=for-the-badge&logoColor=white)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=rPLh5QAedUE">
+    <img src="https://img.youtube.com/vi/rPLh5QAedUE/maxresdefault.jpg" width="80%" alt="Character Demo: Keqing, Yuheng of the Qixing"/>
+  </a>
+  <br/>
+  <sub>Official character demo · <i>Keqing: Yuheng of the Qixing</i> · Genshin Impact on YouTube</sub>
+</p>
 
-**Code, Data & Systems**<br/>
-![Python](https://img.shields.io/badge/Python-b57edc?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-b57edc?style=for-the-badge&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-b57edc?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-b57edc?style=for-the-badge&logo=postgresql&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-b57edc?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-b57edc?style=for-the-badge&logo=docker&logoColor=white)
-![Zeek](https://img.shields.io/badge/Zeek-b57edc?style=for-the-badge&logoColor=white)
-![DPDK](https://img.shields.io/badge/DPDK-b57edc?style=for-the-badge&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-b57edc?style=for-the-badge&logo=wireshark&logoColor=white)
+<br/>
 
-</div>
+## Contact
 
----
-
-## 📊 Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Mrgintamago&show_icons=true&count_private=true&hide_border=true&bg_color=1a0b2e&title_color=b57edc&icon_color=d7a8ff&text_color=e9d5ff)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mrgintamago&layout=compact&hide_border=true&bg_color=1a0b2e&title_color=b57edc&text_color=e9d5ff)
-
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Mrgintamago&hide_border=true&background=1a0b2e&ring=b57edc&fire=d7a8ff&currStreakLabel=b57edc&sideLabels=e9d5ff&currStreakNum=e9d5ff&sideNums=e9d5ff&dates=a78bfa)
-
-</div>
-
----
-
-## 🌌 Side Quests
-
-- ⚡ Keqing main từ ngày đầu — Electro, nhanh, gọn, không chờ ai.
-- 🛡️ Đang đào sâu: prompt injection, tool-call abuse, guardrail cho LLM agent trong SOC.
-- 🔬 Viết rule Wazuh/YARA và phân tích mẫu trong FLARE-VM.
-- 🎮 Thời gian còn lại: Hoyo games.
-
----
-
-## 🤝 Connect
-
-<div align="center">
-
-[![Facebook](https://img.shields.io/badge/Facebook-6a3093?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/micu.keq.furi/)
-[![Discord](https://img.shields.io/badge/Discord-6a3093?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/695651549128556654)
-[![Email](https://img.shields.io/badge/Gmail-6a3093?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xuanquanghhh1@gmail.com)
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Mrgintamago.Mrgintamago&left_color=%232a0845&right_color=%23b57edc)
-
-![Genshin GIF](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZW8zdGs3bTZobm1xMDhvbTR3MWVmeG4zdTlidTNnYzRlNWIzY3NleSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/32o1C0pz7HHC32ShtI/giphy.gif)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b57edc,50:6a3093,100:2a0845&height=120&section=footer" />
-
-</div>
+<p>
+<a href="mailto:xuanquanghhh1@gmail.com"><img src="https://img.shields.io/badge/Email-1e0b36?style=for-the-badge&logo=gmail&logoColor=c4a1f0"/></a>
+<a href="https://discordapp.com/users/695651549128556654"><img src="https://img.shields.io/badge/Discord-1e0b36?style=for-the-badge&logo=discord&logoColor=c4a1f0"/></a>
+<a href="https://www.facebook.com/micu.keq.furi/"><img src="https://img.shields.io/badge/Facebook-1e0b36?style=for-the-badge&logo=facebook&logoColor=c4a1f0"/></a>
+</p>
