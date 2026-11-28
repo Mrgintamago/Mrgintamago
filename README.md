@@ -21,7 +21,6 @@ I build guardrails for LLM agents inside the SOC, write detections in Wazuh and 
 </tr>
 </table>
 
-<p align="center"><img src="assets/electro-slash.gif" width="100%"/></p>
 
 ### Experience
 
@@ -57,9 +56,9 @@ I build guardrails for LLM agents inside the SOC, write detections in Wazuh and 
 <br/>
 
 <p align="center">
-  <img src="assets/opulent-1.gif" width="30%"/>
-  <img src="assets/idle.gif" width="30%"/>
-  <img src="assets/opulent-3.gif" width="30%"/>
+  <img src="assets/opulent-1.gif" height="380"/>
+  <img src="assets/idle.gif" height="380"/>
+  <img src="assets/opulent-3.gif" height="380"/>
 </p>
 
 <p align="center">
@@ -71,8 +70,8 @@ I build guardrails for LLM agents inside the SOC, write detections in Wazuh and 
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=rPLh5QAedUE"><img src="https://img.youtube.com/vi/rPLh5QAedUE/maxresdefault.jpg" width="49%"/></a>
-  <img src="assets/liyue.gif" width="30%"/>
+  <a href="https://www.youtube.com/watch?v=rPLh5QAedUE"><img src="https://img.youtube.com/vi/rPLh5QAedUE/maxresdefault.jpg" height="240"/></a>
+  <img src="assets/liyue.gif" height="240"/>
   <br/><sub>Character Demo · Keqing: Yuheng of the Qixing</sub>
 </p>
 
